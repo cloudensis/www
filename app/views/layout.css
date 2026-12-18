@@ -1,0 +1,51 @@
+@scope (.layout) {
+  :scope {
+    display: flex;
+    flex-direction: column;
+    min-height: 100svh;
+  }
+  .header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    height: 3.5rem;
+    padding-inline: 1rem;
+    border-bottom: 1px solid var(--border-color-default);
+    background: var(--background-color-default);
+  }
+  .logo {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+  }
+  .main {
+    flex: 1;
+  }
+  .footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 2rem 1rem;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+  .footer nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+  }
+  .footer a {
+    text-decoration: underline;
+  }
+  @media (width >= 64rem) {
+    .header {
+      padding-inline: 1.5rem;
+    }
+    .footer {
+      padding-inline: 2rem;
+    }
+  }
+}
