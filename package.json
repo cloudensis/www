@@ -1,29 +1,30 @@
 {
-	"name": "www",
-	"private": true,
-	"type": "module",
-	"scripts": {
-		"dev": "cf dev",
-		"build": "npm run build:ssg && cf build",
-		"build:ssg": "vite build --mode ssg",
-		"cf-typegen": "cf workers types",
-		"typecheck": "cf workers types && tsc --noEmit",
-		"lint": "biome check",
-		"format": "biome check --write --unsafe"
-	},
-	"dependencies": {
-		"@cloudensis/design-system": "^0.15.0",
-		"hono": "^4.13.23"
-	},
-	"devDependencies": {
-		"@biomejs/biome": "^2.6.10",
-		"@cloudflare/vite-plugin": "2.0.0-rc.10",
-		"@hono/vite-ssg": "^0.3.3",
-		"@tailwindcss/vite": "^4.3.5",
-		"cf": "1.0.0-rc.9",
-		"tailwindcss": "^4.3.5",
-		"typescript": "^7.0.2",
-		"vite": "^8.4.1",
-		"vite-ssr-components": "^0.9.0"
-	}
+  "name": "www",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "cf dev",
+    "build": "cf build",
+    "deploy": "cf deploy",
+    "types": "cf workers types",
+    "check": "cf workers types && vp check",
+    "fix": "cf workers types && vp check --fix",
+    "test": "vp test run"
+  },
+  "dependencies": {
+    "@cloudensis/design-system": "^0.15.0",
+    "hono": "^5.0.3"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.0.3",
+    "@cloudflare/vitest-plugin": "^1.11.3",
+    "@hono/cli": "^1.0.1",
+    "@types/node": "^26.6.12",
+    "cf": "^1.1.0",
+    "vite": "npm:@voidzero-dev/vite-plus-core@^8.4.2000",
+    "vite-plus": "^1.10.0"
+  },
+  "overrides": {
+    "vite": "npm:@voidzero-dev/vite-plus-core@^8.4.2000"
+  }
 }
