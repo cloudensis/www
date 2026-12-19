@@ -12,7 +12,7 @@
     "test": "vp test run"
   },
   "dependencies": {
-    "@cloudensis/design-system": "^0.15.0",
+    "@cloudensis/design-system": "^0.16.0",
     "hono": "^5.0.3"
   },
   "devDependencies": {
