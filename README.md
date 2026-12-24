@@ -6,13 +6,17 @@ Cloudensis合同会社のコーポレートサイト
 
 ```
 app/
-├── index.ts          # all routes and middlewares
-├── handlers/
-├── lib/
-└── views/
-    ├── layout.tsx
-    ├── global.css    # @imports of all CSS
-    └── pages/
+├── index.ts              # Worker entry point
+├── http/
+│   ├── app.ts            # all routes and middlewares
+│   ├── factory.ts        # Env type and handler / middleware factories
+│   ├── handlers/         # one endpoint per file; pages go in page/
+│   ├── middleware/
+│   └── views/
+│       ├── layout.tsx
+│       ├── global.css    # @imports of all CSS
+│       └── pages/
+└── lib/
 ```
 
 ## development
