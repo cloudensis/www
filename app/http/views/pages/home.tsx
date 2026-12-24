@@ -1,4 +1,4 @@
-import { company, services } from "../../lib/const.ts";
+import { company, services } from "../../../lib/const.ts";
 import { Layout } from "../layout.tsx";
 
 export function HomePage() {

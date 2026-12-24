@@ -1,7 +1,7 @@
 import { LogoLockup } from "@cloudensis/design-system/brand/cloudensis/logo-lockup";
 import { raw } from "hono/html";
 import type { Child } from "hono/jsx";
-import { company, site } from "../lib/const.ts";
+import { company, site } from "../../lib/const.ts";
 import globalHref from "./global.css?url";
 
 type Props = { title?: string; noindex?: boolean; children: Child };
